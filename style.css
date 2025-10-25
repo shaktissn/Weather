@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  transition: background 0.5s ease;
+  padding: 10px;
+}
+
+.weather-app {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+  transition: background 0.5s ease;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.search-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+input[type="text"] {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 2px solid #66a6ff;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #89f7fe;
+  box-shadow: 0 0 8px #89f7fe;
+}
+
+button {
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #66a6ff, #89f7fe);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  transform: scale(1.05);
+}
+
+#loading, #error {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+#error {
+  color: red;
+}
+
+#weatherDisplay h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+#weatherDisplay img {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 10px;
+}
+
+#weatherDisplay p {
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Responsive */
+@media(max-width: 480px) {
+  .weather-app {
+    width: 100%;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  input[type="text"], button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  #weatherDisplay h2 {
+    font-size: 20px;
+  }
+
+  #weatherDisplay p {
+    font-size: 16px;
+  }
+
+  #weatherDisplay img {
+    width: 60px;
+    height: 60px;
+  }
+}
